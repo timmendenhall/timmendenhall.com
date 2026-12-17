@@ -1,5 +1,5 @@
 import type { Metadata } from 'next';
-import { FaFilePdf, FaFileWord } from 'react-icons/fa';
+import { FaFilePdf } from 'react-icons/fa';
 import { Reveal, SectionHeading } from '@/components';
 import { education, experience, links, skills } from '@/data/experience';
 import { asset } from '@/lib/asset';
@@ -7,7 +7,7 @@ import { asset } from '@/lib/asset';
 export const metadata: Metadata = {
     title: 'Résumé',
     description:
-        "Tim Mendenhall's experience, skills and education. Download as PDF or Word.",
+        "Tim Mendenhall's experience, skills and education. Download as PDF.",
 };
 
 export default function ResumePage() {
@@ -28,12 +28,6 @@ export default function ResumePage() {
                             className="inline-flex items-center gap-2 rounded-full bg-paper px-5 py-2.5 text-sm font-medium text-ink-950 transition-colors hover:bg-accent-soft"
                         >
                             <FaFilePdf /> PDF
-                        </a>
-                        <a
-                            href={asset(links.resumeDocx)}
-                            className="inline-flex items-center gap-2 rounded-full border border-white/15 px-5 py-2.5 text-sm text-paper transition-colors hover:border-white/40"
-                        >
-                            <FaFileWord /> Word
                         </a>
                     </div>
                 </div>

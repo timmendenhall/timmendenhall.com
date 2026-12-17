@@ -9,7 +9,7 @@ export const experience: Role[] = [
     {
         company: 'Blue Collar Customs',
         title: 'Senior Full-stack Developer',
-        period: '2026 (until August)',
+        period: 'Jan 2026 — Aug 2026',
         highlights: [
             'React',
             'Laravel PHP',
@@ -75,7 +75,7 @@ export const experience: Role[] = [
     {
         company: 'Grand River, Inc.',
         title: 'Software Engineer',
-        period: '2012 — 2013',
+        period: 'Jun 2012 — Jul 2013',
         highlights: ['Magento web development', 'e-Commerce'],
     },
 ];
@@ -129,5 +129,4 @@ export const links = {
     github: 'https://github.com/timmendenhall',
     linkedin: 'https://www.linkedin.com/in/timmendenhall/',
     resumePdf: '/Tim_Mendenhall_Resume.pdf',
-    resumeDocx: '/Tim_Mendenhall_Resume.docx',
 };
