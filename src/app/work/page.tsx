@@ -1,5 +1,34 @@
-import { Work } from '@/components/Work';
+import type { Metadata } from 'next';
+import { ProjectGallery, Reveal, SectionHeading } from '@/components';
+import { projects } from '@/data/projects';
 
-export default async function WorkPage() {
-    return <Work />;
+export const metadata: Metadata = {
+    title: 'Work',
+    description:
+        'Selected projects by Tim Mendenhall across web and mobile, with screenshots and video.',
+};
+
+export default function WorkPage() {
+    return (
+        <div className="mx-auto max-w-6xl px-6 pt-36 md:px-10 md:pt-48">
+            <Reveal>
+                <SectionHeading
+                    as="h1"
+                    eyebrow={`Work · ${projects.length} projects`}
+                    title={
+                        <>
+                            Selected <em className="text-accent-soft">work</em>
+                        </>
+                    }
+                >
+                    Products I&apos;ve architected, built and helped ship for
+                    clients and companies. Open a project for screenshots, video
+                    and the story behind it.
+                </SectionHeading>
+            </Reveal>
+            <div className="mt-16 md:mt-20">
+                <ProjectGallery projects={projects} filters />
+            </div>
+        </div>
+    );
 }

@@ -1,36 +1,32 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# timmendenhall.com
 
-## Getting Started
+Personal portfolio built with Next.js 16, React 19, Tailwind CSS 4 and three.js
+(via React Three Fiber). Exported as a static site and deployed to GitHub Pages.
 
-First, run the development server:
+## Development
 
 ```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
+pnpm install
+pnpm dev      # http://localhost:3000
+pnpm lint
+pnpm build    # static export to ./out
 ```
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+## Adding a project to the Work page
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+1. Put the media in `public/projects/<slug>/`: screenshots (`.png`, `.jpg`,
+   `.webp`) and short clips (`.mp4`/`.webm`, 5–20 s, ideally under 8 MB). Give
+   each video a poster image.
+2. Add an entry to `src/data/projects.ts`. Set `cover` for the card image,
+   `preview` for a clip that plays when the card is hovered, and `media` for the
+   gallery shown when the project is opened. Mark it `featured: true` to show it
+   on the home page.
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+Projects can be linked directly with `/work#<slug>`.
 
-## Learn More
+## Structure
 
-To learn more about Next.js, take a look at the following resources:
-
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
-
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
-
-## Deploy on Vercel
-
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
-
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+- `src/app` — routes (`/`, `/work`, `/about`, `/resume`)
+- `src/components/Hero` — home hero and the three.js particle scene
+- `src/components/Projects` — work cards, gallery and project dialog
+- `src/data` — projects, experience, skills and links
