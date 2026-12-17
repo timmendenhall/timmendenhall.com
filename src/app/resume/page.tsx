@@ -36,7 +36,7 @@ export default function ResumePage() {
             <ol className="mt-20 border-t border-white/8">
                 {experience.map((role) => (
                     <Reveal as="li" key={role.company}>
-                        <div className="grid gap-4 border-b border-white/8 py-10 md:grid-cols-[160px_1fr_1.2fr] md:gap-10">
+                        <div className="grid gap-4 border-b border-white/8 py-10 md:grid-cols-[160px_1fr_1.6fr] md:gap-10">
                             <span className="font-mono text-xs text-dim md:pt-3">
                                 {role.period}
                             </span>
@@ -48,11 +48,11 @@ export default function ResumePage() {
                                     {role.title}
                                 </p>
                             </div>
-                            <ul className="flex flex-wrap content-start gap-2 md:pt-2">
+                            <ul className="space-y-2.5 text-sm leading-relaxed text-mist md:pt-2">
                                 {role.highlights.map((h) => (
                                     <li
                                         key={h}
-                                        className="rounded-full border border-white/10 px-3 py-1 text-xs text-mist"
+                                        className="relative pl-5 before:absolute before:top-[0.7em] before:left-0 before:h-px before:w-2.5 before:bg-accent/70"
                                     >
                                         {h}
                                     </li>
