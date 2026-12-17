@@ -1,27 +1,18 @@
-import {
-    Open_Sans,
-    Recursive,
-    Ubuntu_Sans,
-    Roboto_Condensed,
-    Merriweather_Sans,
-} from 'next/font/google';
+import { Geist, Geist_Mono, Instrument_Serif } from 'next/font/google';
 
-export const openSans = Open_Sans({
+export const sans = Geist({
+    variable: '--font-geist-sans',
     subsets: ['latin'],
 });
 
-export const recursive = Recursive({
+export const mono = Geist_Mono({
+    variable: '--font-geist-mono',
     subsets: ['latin'],
 });
 
-export const ubuntuSans = Ubuntu_Sans({
+export const serif = Instrument_Serif({
+    variable: '--font-instrument-serif',
     subsets: ['latin'],
-});
-
-export const robotoCondensed = Roboto_Condensed({
-    subsets: ['latin'],
-});
-
-export const merriweatherSans = Merriweather_Sans({
-    subsets: ['latin'],
+    weight: '400',
+    style: ['normal', 'italic'],
 });
