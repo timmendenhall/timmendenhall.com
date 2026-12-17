@@ -26,8 +26,7 @@ Projects can be linked directly with `/work#<slug>`.
 
 ## Structure
 
-- `src/app` — routes (`/`, `/work`, `/lab`, `/about`, `/resume`)
+- `src/app` — routes (`/`, `/work`, `/about`, `/resume`)
 - `src/components/Hero` — home hero and the three.js particle scene
-- `src/components/Lab` — `/lab` experiments (instanced wave field)
 - `src/components/Projects` — work cards, gallery and project dialog
 - `src/data` — projects, experience, skills and links
