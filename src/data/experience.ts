@@ -9,7 +9,7 @@ export const experience: Role[] = [
     {
         company: 'Blue Collar Customs',
         title: 'Senior Full-stack Developer',
-        period: '2026 — Present',
+        period: '2026 (until August)',
         highlights: [
             'React',
             'Laravel PHP',
