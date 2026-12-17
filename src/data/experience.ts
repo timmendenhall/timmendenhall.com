@@ -20,7 +20,7 @@ export const experience: Role[] = [
     {
         company: 'Indeed',
         title: 'Software Engineer II-2',
-        period: '2021 — 2025',
+        period: 'Sep 2021 — Jul 2025',
         highlights: [
             'React web development',
             'Datadog logging and monitoring',
@@ -33,7 +33,7 @@ export const experience: Role[] = [
     {
         company: 'Bounteous',
         title: 'Lead Developer',
-        period: '2018 — 2021',
+        period: 'Sep 2018 — Sep 2021',
         highlights: [
             'React web development',
             'React Native app development',
@@ -46,7 +46,7 @@ export const experience: Role[] = [
     {
         company: 'FlashRecruit',
         title: 'Software Development Lead',
-        period: '2016 — 2018',
+        period: 'Mar 2016 — Sep 2018',
         highlights: [
             'Architect',
             'React web development',
@@ -58,13 +58,13 @@ export const experience: Role[] = [
     {
         company: 'MeridianRx',
         title: 'Senior Software Engineer',
-        period: '2015 — 2016',
+        period: 'Aug 2015 — Mar 2016',
         highlights: ['React web development'],
     },
     {
         company: 'Optum, Inc.',
         title: 'Technical Lead',
-        period: '2013 — 2015',
+        period: 'Jul 2013 — Aug 2015',
         highlights: [
             'Angular 1 web development',
             'AEM development',
