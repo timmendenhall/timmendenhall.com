@@ -3,6 +3,7 @@
 import { useEffect, useMemo, useRef, useState, type RefObject } from 'react';
 import { Canvas, useFrame } from '@react-three/fiber';
 import * as THREE from 'three';
+import { useInView, usePrefersReducedMotion } from '@/lib/hooks';
 
 /* Ashima Arts 3D simplex noise (MIT). */
 const noise = /* glsl */ `
@@ -202,37 +203,6 @@ const Orb = ({ count, animate }: { count: number; animate: boolean }) => {
             </lineSegments>
         </group>
     );
-};
-
-// This module only ever renders on the client (loaded with ssr: false),
-// so reading window during the first render is safe.
-const REDUCED_MOTION = '(prefers-reduced-motion: reduce)';
-
-const usePrefersReducedMotion = () => {
-    const [reduced, setReduced] = useState(
-        () => window.matchMedia(REDUCED_MOTION).matches,
-    );
-    useEffect(() => {
-        const mq = window.matchMedia(REDUCED_MOTION);
-        const onChange = (e: MediaQueryListEvent) => setReduced(e.matches);
-        mq.addEventListener('change', onChange);
-        return () => mq.removeEventListener('change', onChange);
-    }, []);
-    return reduced;
-};
-
-const useInView = (ref: RefObject<HTMLElement | null>) => {
-    const [inView, setInView] = useState(true);
-    useEffect(() => {
-        const el = ref.current;
-        if (!el) return;
-        const io = new IntersectionObserver(([entry]) =>
-            setInView(entry.isIntersecting),
-        );
-        io.observe(el);
-        return () => io.disconnect();
-    }, [ref]);
-    return inView;
 };
 
 export interface HeroSceneProps {
