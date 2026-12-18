@@ -42,3 +42,6 @@ next-env.d.ts
 
 # LibreOffice lock files
 .~lock.*#
+
+# local scratch files
+/temp/
