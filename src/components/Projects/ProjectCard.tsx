@@ -91,7 +91,7 @@ export const ProjectCard = ({
             onPointerLeave={onLeave}
             onFocus={onEnter}
             onBlur={onLeave}
-            aria-label={`Open ${project.title} for ${project.client}`}
+            aria-label={`Open ${project.title}, ${project.client}`}
             className="group block w-full cursor-pointer text-left [perspective:1200px]"
         >
             <div className="relative aspect-[4/3] [transform:rotateX(var(--rx,0deg))_rotateY(var(--ry,0deg))] overflow-hidden rounded-2xl bg-ink-800 ring-1 ring-white/8 transition-[transform,box-shadow] duration-700 ease-out-expo group-hover:shadow-[0_40px_80px_-30px_rgba(0,0,0,0.9)] group-hover:ring-white/20">

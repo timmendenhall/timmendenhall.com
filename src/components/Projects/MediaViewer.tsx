@@ -25,7 +25,7 @@ export const MediaViewer = ({
     if (!current) return null;
 
     return (
-        <div className="flex flex-col gap-4">
+        <div className="flex min-w-0 flex-col gap-4">
             <figure className="relative">
                 <div className="relative aspect-[16/11] overflow-hidden rounded-xl bg-ink-900 ring-1 ring-white/8">
                     {current.type === 'image' ? (
