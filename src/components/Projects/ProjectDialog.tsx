@@ -73,7 +73,7 @@ export const ProjectDialog = ({
                         title={project.title}
                     />
 
-                    <div className="flex flex-col lg:pt-10">
+                    <div className="flex min-w-0 flex-col lg:pt-10">
                         <p className="eyebrow">{project.client}</p>
                         <h2
                             id="project-dialog-title"

@@ -21,9 +21,9 @@ export default function WorkPage() {
                         </>
                     }
                 >
-                    Products I&apos;ve architected, built and helped ship for
-                    clients and companies. Open a project for screenshots, video
-                    and the story behind it.
+                    Personal projects I&apos;ve designed and built from scratch,
+                    and products I&apos;ve helped ship for clients. Open a
+                    project for screenshots, video and the story behind it.
                 </SectionHeading>
             </Reveal>
             <div className="mt-16 md:mt-20">
